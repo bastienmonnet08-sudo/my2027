@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f3eb"><meta name="description" content="Ton journal personnel de progression pour 2027.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>MY 2027</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar"><a class="brand" href="#home" aria-label="MY 2027 accueil"><span class="brand-mark">m</span><span>MY <b>2027</b></span></a><button class="icon-btn" id="settingsBtn" aria-label="Paramètres">☼</button></header>
+    <main id="view" tabindex="-1"></main>
+    <nav class="tabbar" aria-label="Navigation principale">
+      <button class="tab active" data-page="home"><span>⌂</span><small>Accueil</small></button>
+      <button class="tab" data-page="trackers"><span>◷</span><small>Trackers</small></button>
+      <button class="tab" data-page="stats"><span>▥</span><small>Statistiques</small></button>
+      <button class="tab" data-page="discoveries"><span>✳</span><small>Découvertes</small></button>
+    </nav>
+  </div>
+  <dialog id="settingsDialog" class="modal"><form method="dialog"><div class="modal-head"><div><p class="eyebrow">TON ESPACE</p><h2>Paramètres</h2></div><button class="icon-btn" aria-label="Fermer">×</button></div><p class="muted">Tes données sont enregistrées sur cet appareil, dans ce navigateur.</p><button type="button" class="secondary-btn full" id="exportBtn">Exporter mes données (.json)</button><label class="import-label">Importer une sauvegarde<input type="file" id="importFile" accept="application/json"></label><button type="button" class="danger-btn full" id="resetBtn">Réinitialiser toutes les données</button><p class="tiny muted">Pense à exporter régulièrement une sauvegarde, surtout avant de changer de téléphone ou de navigateur.</p></form></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body></html>
